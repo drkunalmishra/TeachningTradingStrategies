@@ -1,0 +1,1574 @@
+[
+    {
+        "id": "fama-1970-emh",
+        "title": "Efficient Capital Markets: A Review of Theory and Empirical Work",
+        "authors": [
+            "Eugene F. Fama"
+        ],
+        "year": 1970,
+        "link": "https://www.jstor.org/stable/2325486",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Efficient Market Hypothesis"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Review of empirical work on random walk and efficient markets.",
+        "key_findings": "Markets are largely efficient; prices fully reflect available information.",
+        "backtest_period": "Various prior to 1970",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Does not account for behavioral anomalies discovered later.",
+        "implementation_notes": "Foundational theory, not directly implemented as a trading strategy.",
+        "beginner_summary": "A cornerstone paper arguing that stock prices reflect all known information.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "fama-1965-random-walk",
+        "title": "The Behavior of Stock-Market Prices",
+        "authors": [
+            "Eugene F. Fama"
+        ],
+        "year": 1965,
+        "link": "https://www.jstor.org/stable/2350752",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Random Walk"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Statistical analysis of daily stock price changes.",
+        "key_findings": "Stock prices follow a random walk; past prices cannot predict future prices.",
+        "backtest_period": "Late 1950s - Early 1960s",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Limited to daily frequencies and simpler statistical methods.",
+        "implementation_notes": "Suggests buy-and-hold is superior to active trading based on past prices.",
+        "beginner_summary": "Demonstrates that stock price movements are random and unpredictable.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "samuelson-1965-martingale",
+        "title": "Proof That Properly Anticipated Prices Fluctuate Randomly",
+        "authors": [
+            "Paul A. Samuelson"
+        ],
+        "year": 1965,
+        "link": "https://www.jstor.org/stable/3003046",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Martingale pricing"
+        ],
+        "market_covered": "General",
+        "assets_covered": [
+            "Any"
+        ],
+        "methodology": "Mathematical proof based on rational expectations.",
+        "key_findings": "In an informationally efficient market, price changes must be unforecastable if they are properly anticipated.",
+        "backtest_period": "Theoretical",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Assumes all participants are perfectly rational.",
+        "implementation_notes": "Forms the theoretical basis for modern option pricing.",
+        "beginner_summary": "Proves mathematically that if markets are efficient, prices will seem to fluctuate randomly.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "lo-2004-amh",
+        "title": "The Adaptive Markets Hypothesis",
+        "authors": [
+            "Andrew W. Lo"
+        ],
+        "year": 2004,
+        "link": "https://doi.org/10.3905/jpm.2004.442611",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Adaptive Markets Hypothesis"
+        ],
+        "market_covered": "Global",
+        "assets_covered": [
+            "Any"
+        ],
+        "methodology": "Evolutionary framework combining EMH and behavioral finance.",
+        "key_findings": "Market efficiency is not binary but varies over time based on environmental conditions and participant behavior.",
+        "backtest_period": "Theoretical with empirical examples",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Hard to quantify precisely when market regimes will shift.",
+        "implementation_notes": "Strategies must adapt as market environments and competition change.",
+        "beginner_summary": "Proposes that markets evolve like biological systems, sometimes being efficient and sometimes behavioral.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "soros-1987-reflexivity",
+        "title": "The Alchemy of Finance",
+        "authors": [
+            "George Soros"
+        ],
+        "year": 1987,
+        "link": "link_to_verify",
+        "source_type": "Book",
+        "strategy_tags": [
+            "Reflexivity"
+        ],
+        "market_covered": "Global Macro",
+        "assets_covered": [
+            "Equities",
+            "Currencies",
+            "Commodities"
+        ],
+        "methodology": "Philosophical and experiential framework for trading.",
+        "key_findings": "Market participants' biases affect market fundamentals, which in turn affect participant biases.",
+        "backtest_period": "1970s - 1980s",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Qualitative framework, difficult to backtest systematically.",
+        "implementation_notes": "Look for feedback loops between asset prices and economic fundamentals.",
+        "beginner_summary": "Explains how investor beliefs can actually change the underlying economic reality.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "shleifer-1997-limits",
+        "title": "The Limits of Arbitrage",
+        "authors": [
+            "Andrei Shleifer",
+            "Robert W. Vishny"
+        ],
+        "year": 1997,
+        "link": "https://doi.org/10.1111/j.1540-6261.1997.tb03807.x",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Limits to arbitrage"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Theoretical model of delegated portfolio management.",
+        "key_findings": "Arbitrage is risky and costly, allowing mispricings to persist longer than expected.",
+        "backtest_period": "Theoretical",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Model simplifies complex institutional constraints.",
+        "implementation_notes": "Arbitrageurs must carefully manage liquidity and margin constraints.",
+        "beginner_summary": "Explains why 'smart money' cannot always correct market mispricings immediately.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "grossman-1980-information",
+        "title": "On the Impossibility of Informationally Efficient Markets",
+        "authors": [
+            "Sanford J. Grossman",
+            "Joseph E. Stiglitz"
+        ],
+        "year": 1980,
+        "link": "https://www.jstor.org/stable/1805228",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Information cost paradox"
+        ],
+        "market_covered": "Theoretical",
+        "assets_covered": [
+            "Any"
+        ],
+        "methodology": "Equilibrium modeling.",
+        "key_findings": "If information is costly, prices cannot perfectly reflect all available information.",
+        "backtest_period": "Theoretical",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Abstract model without empirical testing.",
+        "implementation_notes": "Justifies the existence of active management to uncover mispricings.",
+        "beginner_summary": "Argues that perfect market efficiency is impossible because people need an incentive to gather information.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "markowitz-1952-mpt",
+        "title": "Portfolio Selection",
+        "authors": [
+            "Harry Markowitz"
+        ],
+        "year": 1952,
+        "link": "https://www.jstor.org/stable/2975974",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Modern Portfolio Theory"
+        ],
+        "market_covered": "General",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Mean-variance optimization.",
+        "key_findings": "Investors should consider the covariance between assets, not just individual risk/return.",
+        "backtest_period": "Theoretical",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Assumes normal distribution of returns and static correlations.",
+        "implementation_notes": "Use mean-variance optimization with constraints to prevent extreme weights.",
+        "beginner_summary": "The foundational paper on diversification, showing how to balance risk and reward.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "sharpe-1964-capm",
+        "title": "Capital Asset Prices: A Theory of Market Equilibrium under Conditions of Risk",
+        "authors": [
+            "William F. Sharpe"
+        ],
+        "year": 1964,
+        "link": "https://doi.org/10.1111/j.1540-6261.1964.tb02865.x",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "CAPM"
+        ],
+        "market_covered": "General",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Equilibrium modeling extending MPT.",
+        "key_findings": "Expected return of an asset is linearly related to its beta (market risk).",
+        "backtest_period": "Theoretical",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Empirically, the relationship is flatter than CAPM predicts.",
+        "implementation_notes": "Beta remains a standard benchmark for assessing risk exposure.",
+        "beginner_summary": "Introduces Beta as a measure of an asset's risk relative to the overall market.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "fama-1992-cross-section",
+        "title": "The Cross-Section of Expected Stock Returns",
+        "authors": [
+            "Eugene F. Fama",
+            "Kenneth R. French"
+        ],
+        "year": 1992,
+        "link": "https://doi.org/10.1111/j.1540-6261.1992.tb04398.x",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Fama-French models"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Cross-sectional regressions of returns on various firm characteristics.",
+        "key_findings": "Size and value factors capture the cross-section of average returns better than market beta alone.",
+        "backtest_period": "1963-1990",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Does not explain momentum or other later-discovered anomalies.",
+        "implementation_notes": "Basis for value and small-cap investing strategies.",
+        "beginner_summary": "Shows that small companies and cheap (value) companies tend to outperform the market.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "black-1992-litterman",
+        "title": "Global Portfolio Optimization",
+        "authors": [
+            "Fischer Black",
+            "Robert Litterman"
+        ],
+        "year": 1992,
+        "link": "https://doi.org/10.2469/faj.v48.n5.28",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Black-Litterman"
+        ],
+        "market_covered": "Global Equities/Bonds",
+        "assets_covered": [
+            "Equities",
+            "Bonds",
+            "Currencies"
+        ],
+        "methodology": "Bayesian approach combining market equilibrium with investor views.",
+        "key_findings": "Produces more stable and intuitive portfolio weights than standard mean-variance optimization.",
+        "backtest_period": "Theoretical with examples",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Requires specifying the confidence level in subjective views.",
+        "implementation_notes": "Use as a robust alternative to standard MPT for asset allocation.",
+        "beginner_summary": "A method to combine an investor's personal market views with general market equilibrium to build a portfolio.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "asness-2012-risk-parity",
+        "title": "Risk Parity: Why We Bother",
+        "authors": [
+            "Cliff Asness",
+            "Andrea Frazzini",
+            "Lasse Heje Pedersen"
+        ],
+        "year": 2012,
+        "link": "link_to_verify",
+        "source_type": "White Paper",
+        "strategy_tags": [
+            "Risk parity"
+        ],
+        "market_covered": "Global Multi-Asset",
+        "assets_covered": [
+            "Equities",
+            "Bonds",
+            "Commodities"
+        ],
+        "methodology": "Equalizing risk contribution from different asset classes.",
+        "key_findings": "Leveraging a diversified portfolio of equal-risk assets improves risk-adjusted returns compared to a 60/40 portfolio.",
+        "backtest_period": "1926-2010",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Vulnerable to simultaneous spikes in correlations across asset classes.",
+        "implementation_notes": "Requires leverage to achieve equity-like returns.",
+        "beginner_summary": "Allocates money so that each asset class contributes an equal amount of risk to the portfolio.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "kelly-1956-criterion",
+        "title": "A New Interpretation of Information Rate",
+        "authors": [
+            "John L. Kelly Jr."
+        ],
+        "year": 1956,
+        "link": "https://doi.org/10.1002/j.1538-7305.1956.tb03809.x",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Kelly Criterion"
+        ],
+        "market_covered": "Theoretical",
+        "assets_covered": [
+            "Any"
+        ],
+        "methodology": "Information theory applied to gambling and investing.",
+        "key_findings": "Sizing bets according to edge and odds maximizes the long-term growth rate of wealth.",
+        "backtest_period": "Theoretical",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Requires precise estimation of probabilities; full Kelly can be highly volatile.",
+        "implementation_notes": "Practitioners often use 'Half-Kelly' to reduce drawdowns.",
+        "beginner_summary": "A mathematical formula to determine the optimal size of a series of bets.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "moskowitz-2012-ts-momentum",
+        "title": "Time Series Momentum",
+        "authors": [
+            "Tobias J. Moskowitz",
+            "Yao Hua Ooi",
+            "Lasse Heje Pedersen"
+        ],
+        "year": 2012,
+        "link": "https://doi.org/10.1016/j.jfineco.2011.11.003",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Time-series momentum",
+            "Trend following"
+        ],
+        "market_covered": "Global Futures",
+        "assets_covered": [
+            "Equities",
+            "Bonds",
+            "Currencies",
+            "Commodities"
+        ],
+        "methodology": "Analyzing predictive power of asset's own past return.",
+        "key_findings": "Past 12-month returns positively predict future returns across diverse asset classes.",
+        "backtest_period": "1985-2009",
+        "reported_metrics": "Annualized Sharpe ratio > 1.0 (pooled strategy)",
+        "limitations": "Subject to sudden trend reversals (momentum crashes).",
+        "implementation_notes": "Scale positions by inverse volatility to maintain consistent risk.",
+        "beginner_summary": "Assets that have gone up recently tend to keep going up, and vice versa, independent of other assets.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "jegadeesh-1993-cs-momentum",
+        "title": "Returns to Buying Winners and Selling Losers",
+        "authors": [
+            "Narasimhan Jegadeesh",
+            "Sheridan Titman"
+        ],
+        "year": 1993,
+        "link": "https://doi.org/10.1111/j.1540-6261.1993.tb04702.x",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Cross-sectional momentum"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Sorting stocks based on past 3- to 12-month returns.",
+        "key_findings": "Buying past winners and selling past losers generates significant positive returns over 3 to 12 months.",
+        "backtest_period": "1965-1989",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "High turnover and transaction costs.",
+        "implementation_notes": "Often combined with value factors for diversification.",
+        "beginner_summary": "Stocks that have outperformed their peers recently tend to continue outperforming in the near term.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "antonacci-2014-dual-momentum",
+        "title": "Risk Premia Harvesting Through Dual Momentum",
+        "authors": [
+            "Gary Antonacci"
+        ],
+        "year": 2014,
+        "link": "link_to_verify",
+        "source_type": "White Paper",
+        "strategy_tags": [
+            "Dual momentum"
+        ],
+        "market_covered": "Global Equities/Bonds",
+        "assets_covered": [
+            "Equities",
+            "Bonds"
+        ],
+        "methodology": "Combining relative (cross-sectional) and absolute (time-series) momentum.",
+        "key_findings": "Using absolute momentum as a trend filter significantly reduces drawdowns.",
+        "backtest_period": "1974-2013",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Can lag during rapid market recoveries.",
+        "implementation_notes": "Simple to implement using ETFs.",
+        "beginner_summary": "Invests in the best-performing assets, but moves to cash or bonds if everything is going down.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "gatev-2006-pairs",
+        "title": "Pairs Trading: Performance of a Relative-Value Arbitrage Rule",
+        "authors": [
+            "Evan Gatev",
+            "William N. Goetzmann",
+            "K. Geert Rouwenhorst"
+        ],
+        "year": 2006,
+        "link": "https://doi.org/10.1093/rfs/hhj020",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Pairs trading",
+            "Cointegration",
+            "Mean reversion"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Distance-based method to identify pairs of stocks moving together.",
+        "key_findings": "Pairs trading yields annualized excess returns of up to 11%.",
+        "backtest_period": "1962-2002",
+        "reported_metrics": "Annualized excess return up to 11%",
+        "limitations": "Returns have compressed in recent years due to increased competition.",
+        "implementation_notes": "Requires careful accounting of transaction costs and shorting constraints.",
+        "beginner_summary": "Finds two stocks that usually move together, and trades when their prices temporarily diverge.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "engle-1987-cointegration",
+        "title": "Co-Integration and Error Correction: Representation, Estimation, and Testing",
+        "authors": [
+            "Robert F. Engle",
+            "C. W. J. Granger"
+        ],
+        "year": 1987,
+        "link": "https://www.jstor.org/stable/1913236",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Cointegration"
+        ],
+        "market_covered": "Theoretical/Econometrics",
+        "assets_covered": [
+            "Any"
+        ],
+        "methodology": "Econometric formulation of non-stationary time series that share a common stochastic drift.",
+        "key_findings": "Establishes a rigorous statistical test for long-term equilibrium relationships between variables.",
+        "backtest_period": "Theoretical",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Relationships can break down (structural breaks).",
+        "implementation_notes": "Foundation for statistical arbitrage and advanced pairs trading.",
+        "beginner_summary": "Provides the mathematical proof to find prices that are 'tied together' over the long run.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "ang-2006-low-volatility",
+        "title": "The Cross-Section of Volatility and Expected Returns",
+        "authors": [
+            "Andrew Ang",
+            "Robert J. Hodrick",
+            "Yuhang Xing",
+            "Xiaoyan Zhang"
+        ],
+        "year": 2006,
+        "link": "https://doi.org/10.1111/j.1540-6261.2006.00836.x",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Low volatility anomaly"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Sorting stocks by idiosyncratic volatility.",
+        "key_findings": "Stocks with high idiosyncratic volatility have abysmally low average returns.",
+        "backtest_period": "1963-2000",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "High-vol stocks are often hard to short or illiquid.",
+        "implementation_notes": "Focus on going long low-volatility stocks rather than shorting high-volatility ones.",
+        "beginner_summary": "Contrary to typical risk/reward rules, the most volatile stocks actually provide the worst returns.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "bernard-1989-pead",
+        "title": "Post-Earnings-Announcement Drift",
+        "authors": [
+            "Victor L. Bernard",
+            "Jacob K. Thomas"
+        ],
+        "year": 1989,
+        "link": "https://doi.org/10.1016/0165-4101(89)90016-1",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Post-earnings announcement drift"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Analyzing stock returns following earnings surprises.",
+        "key_findings": "Stock prices drift in the direction of the earnings surprise for several months after the announcement.",
+        "backtest_period": "1974-1986",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "A significant portion of the drift occurs on the announcement day.",
+        "implementation_notes": "Requires rapid execution post-announcement or systematic holding over a quarter.",
+        "beginner_summary": "When a company reports surprisingly good earnings, its stock price tends to keep drifting upward for months.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "box-1970-arima",
+        "title": "Time Series Analysis: Forecasting and Control",
+        "authors": [
+            "George E. P. Box",
+            "Gwilym M. Jenkins"
+        ],
+        "year": 1970,
+        "link": "link_to_verify",
+        "source_type": "Book",
+        "strategy_tags": [
+            "ARIMA"
+        ],
+        "market_covered": "Theoretical/Econometrics",
+        "assets_covered": [
+            "Any"
+        ],
+        "methodology": "Autoregressive Integrated Moving Average modeling.",
+        "key_findings": "Provides a systematic method (Box-Jenkins) to identify, estimate, and forecast stationary time series.",
+        "backtest_period": "Theoretical",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Assumes linear relationships; financial returns often have non-linear volatility clustering.",
+        "implementation_notes": "Combine with GARCH models for better financial forecasting.",
+        "beginner_summary": "The classic textbook method for forecasting future values based on past values and errors.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "kalman-1960-filter",
+        "title": "A New Approach to Linear Filtering and Prediction Problems",
+        "authors": [
+            "Rudolf E. Kalman"
+        ],
+        "year": 1960,
+        "link": "https://doi.org/10.1115/1.3662552",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Kalman Filter"
+        ],
+        "market_covered": "Theoretical/Engineering",
+        "assets_covered": [
+            "Any"
+        ],
+        "methodology": "Recursive algorithm estimating internal state from noisy measurements.",
+        "key_findings": "Optimally estimates hidden variables in linear dynamic systems.",
+        "backtest_period": "Theoretical",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Standard form assumes linear systems and Gaussian noise.",
+        "implementation_notes": "Widely used in pairs trading to dynamically estimate the hedge ratio.",
+        "beginner_summary": "A mathematical algorithm that continually updates its 'best guess' of a hidden value based on noisy incoming data.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "rabiner-1989-hmm",
+        "title": "A Tutorial on Hidden Markov Models and Selected Applications in Speech Recognition",
+        "authors": [
+            "Lawrence R. Rabiner"
+        ],
+        "year": 1989,
+        "link": "https://doi.org/10.1109/5.18626",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Hidden Markov Models"
+        ],
+        "market_covered": "Theoretical/Engineering",
+        "assets_covered": [
+            "Any"
+        ],
+        "methodology": "Statistical modeling of systems with unobserved (hidden) states.",
+        "key_findings": "Effective framework for identifying probabilistic transitions between distinct regimes.",
+        "backtest_period": "Theoretical",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Requires careful specification of the number of states.",
+        "implementation_notes": "Apply to market data to identify 'bull', 'bear', or 'high-volatility' regimes dynamically.",
+        "beginner_summary": "A statistical tool used to figure out what 'hidden state' or 'market regime' we are currently in.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "gu-2020-ml-asset-pricing",
+        "title": "Empirical Asset Pricing via Machine Learning",
+        "authors": [
+            "Shihao Gu",
+            "Bryan Kelly",
+            "Dacheng Xiu"
+        ],
+        "year": 2020,
+        "link": "https://doi.org/10.1093/rfs/hhaa009",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Machine learning forecasting"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Comparing various ML methods (Trees, Neural Nets) for predicting returns.",
+        "key_findings": "Neural networks and random forests significantly outperform standard linear models in out-of-sample prediction.",
+        "backtest_period": "1957-2016",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Black-box nature makes economic interpretation difficult.",
+        "implementation_notes": "Requires careful regularization to avoid overfitting on noisy financial data.",
+        "beginner_summary": "Shows that modern machine learning techniques are better at predicting stock returns than traditional statistics.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "sirignano-2019-deep-learning",
+        "title": "Universal Features of Price Formation in Financial Markets: Perspectives From Deep Learning",
+        "authors": [
+            "Justin Sirignano",
+            "Rama Cont"
+        ],
+        "year": 2019,
+        "link": "https://doi.org/10.1080/14697688.2019.1622295",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Deep learning forecasting"
+        ],
+        "market_covered": "US Equities (High Frequency)",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Training deep neural networks on massive limit order book datasets.",
+        "key_findings": "Identifies universal features in order flow dynamics that generalize across different stocks.",
+        "backtest_period": "2014-2015",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Highly computationally expensive; alpha degrades very quickly.",
+        "implementation_notes": "Transfer learning can be used to apply models trained on liquid stocks to illiquid ones.",
+        "beginner_summary": "Uses deep learning to find universal patterns in the microsecond-level trading data of thousands of stocks.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "fama-1988-dividend",
+        "title": "Dividend Yields and Expected Stock Returns",
+        "authors": [
+            "Eugene F. Fama",
+            "Kenneth R. French"
+        ],
+        "year": 1988,
+        "link": "https://doi.org/10.1016/0304-405X(88)90020-7",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Mean reversion"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Regressing stock returns on dividend yields over long horizons.",
+        "key_findings": "High dividend yields predict higher returns, suggesting long-term mean reversion in stock prices.",
+        "backtest_period": "1927-1986",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Predictive power is mostly concentrated in long horizons (multi-year).",
+        "implementation_notes": "Used more for strategic asset allocation than active trading.",
+        "beginner_summary": "Shows that stock prices slowly revert to their historical averages relative to dividends.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "galton-1886-regression",
+        "title": "Regression Towards Mediocrity in Hereditary Stature",
+        "authors": [
+            "Francis Galton"
+        ],
+        "year": 1886,
+        "link": "link_to_verify",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Galton regression to mean"
+        ],
+        "market_covered": "Theoretical",
+        "assets_covered": [
+            "Any"
+        ],
+        "methodology": "Statistical analysis of biological traits.",
+        "key_findings": "Extreme observations tend to be followed by observations closer to the mean.",
+        "backtest_period": "Theoretical",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Not originally a financial paper.",
+        "implementation_notes": "Fundamental concept behind mean-reversion trading and statistical arbitrage.",
+        "beginner_summary": "The original paper defining 'regression to the mean'\u2014the idea that extremes are usually followed by more normal outcomes.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "carhart-1997-momentum",
+        "title": "On Persistence in Mutual Fund Performance",
+        "authors": [
+            "Mark M. Carhart"
+        ],
+        "year": 1997,
+        "link": "https://doi.org/10.1111/j.1540-6261.1997.tb03808.x",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Factor investing",
+            "Cross-sectional momentum"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Adding a momentum factor to the Fama-French 3-factor model.",
+        "key_findings": "The 4-factor model almost completely explains the persistence in mutual fund returns; most 'alpha' is just momentum exposure.",
+        "backtest_period": "1962-1993",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Requires higher turnover to maintain momentum exposure.",
+        "implementation_notes": "Standard benchmark model for evaluating fund managers.",
+        "beginner_summary": "Added 'momentum' to the standard model, showing that most successful fund managers were just riding trends.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "fama-2015-five-factor",
+        "title": "A Five-Factor Asset Pricing Model",
+        "authors": [
+            "Eugene F. Fama",
+            "Kenneth R. French"
+        ],
+        "year": 2015,
+        "link": "https://doi.org/10.1016/j.jfineco.2014.10.010",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Factor investing"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Adding profitability and investment factors to the 3-factor model.",
+        "key_findings": "Profitable firms and firms that invest conservatively perform better than expected.",
+        "backtest_period": "1963-2013",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Makes the 'value' factor somewhat redundant.",
+        "implementation_notes": "Basis for modern 'Quality' factor investing.",
+        "beginner_summary": "Updates the famous model by showing that highly profitable, conservative companies tend to be great investments.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "haugen-1991-low-vol",
+        "title": "The Efficient Market Inefficiency of Capitalization-Weighted Stock Portfolios",
+        "authors": [
+            "Robert A. Haugen",
+            "Nardin L. Baker"
+        ],
+        "year": 1991,
+        "link": "link_to_verify",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Low volatility anomaly"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Optimization of minimum variance portfolios.",
+        "key_findings": "Minimum variance portfolios significantly outperform capitalization-weighted indices.",
+        "backtest_period": "1972-1989",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Min-vol portfolios can have high turnover and sector concentration.",
+        "implementation_notes": "Apply sector constraints when optimizing.",
+        "beginner_summary": "One of the first papers showing that building a low-risk portfolio actually beats the market.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "roll-1984-orange-juice",
+        "title": "Orange Juice and Weather",
+        "authors": [
+            "Richard Roll"
+        ],
+        "year": 1984,
+        "link": "https://www.jstor.org/stable/1814631",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Information cost paradox"
+        ],
+        "market_covered": "Commodities",
+        "assets_covered": [
+            "Commodities"
+        ],
+        "methodology": "Analyzing weather forecasts and frozen concentrated orange juice futures.",
+        "key_findings": "Futures prices actually predict errors in government weather forecasts.",
+        "backtest_period": "1975-1981",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Specific to a weather-dependent commodity.",
+        "implementation_notes": "Highlights the aggregate informational efficiency of markets.",
+        "beginner_summary": "Shows that commodity markets are so efficient they can actually predict the weather better than meteorologists.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "malkiel-1973-random-walk",
+        "title": "A Random Walk Down Wall Street",
+        "authors": [
+            "Burton G. Malkiel"
+        ],
+        "year": 1973,
+        "link": "link_to_verify",
+        "source_type": "Book",
+        "strategy_tags": [
+            "Efficient Market Hypothesis",
+            "Random Walk"
+        ],
+        "market_covered": "General",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Synthesis of academic research for a popular audience.",
+        "key_findings": "A blindfolded monkey throwing darts at a newspaper could select a portfolio that would do just as well as one carefully selected by experts.",
+        "backtest_period": "Historical review",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Dismisses some legitimate anomalies and factor premia.",
+        "implementation_notes": "The primary justification for passive index investing.",
+        "beginner_summary": "The famous book arguing that trying to beat the market is futile, popularizing the index fund.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "kahneman-1979-prospect",
+        "title": "Prospect Theory: An Analysis of Decision under Risk",
+        "authors": [
+            "Daniel Kahneman",
+            "Amos Tversky"
+        ],
+        "year": 1979,
+        "link": "https://www.jstor.org/stable/1914185",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Reflexivity",
+            "Behavioral Finance"
+        ],
+        "market_covered": "Theoretical",
+        "assets_covered": [
+            "Any"
+        ],
+        "methodology": "Experimental psychology.",
+        "key_findings": "People value gains and losses differently, being risk-averse with gains and risk-seeking with losses.",
+        "backtest_period": "Theoretical",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "A model of individual behavior, translating to market pricing is complex.",
+        "implementation_notes": "Explains why traders often hold losing positions too long (disposition effect).",
+        "beginner_summary": "The foundational paper of behavioral economics, showing that humans are not perfectly rational calculating machines.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "desmet-2001-trend",
+        "title": "Trend Following",
+        "authors": [
+            "Michael Covel"
+        ],
+        "year": 2004,
+        "link": "link_to_verify",
+        "source_type": "Book",
+        "strategy_tags": [
+            "Trend following"
+        ],
+        "market_covered": "Global Macro",
+        "assets_covered": [
+            "Equities",
+            "Bonds",
+            "Currencies",
+            "Commodities"
+        ],
+        "methodology": "Qualitative review of CTA strategies.",
+        "key_findings": "Systematic, rules-based trend following across diverse asset classes yields uncorrelated positive returns.",
+        "backtest_period": "1970s-2000s",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Prone to long periods of flat returns (drawdowns) during choppy markets.",
+        "implementation_notes": "Requires strict discipline and robust risk management.",
+        "beginner_summary": "Profiles successful traders who use simple rules to ride long-term market trends.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "chan-2013-algorithmic",
+        "title": "Algorithmic Trading: Winning Strategies and Their Rationale",
+        "authors": [
+            "Ernest P. Chan"
+        ],
+        "year": 2013,
+        "link": "link_to_verify",
+        "source_type": "Book",
+        "strategy_tags": [
+            "Mean reversion",
+            "Cointegration",
+            "Momentum"
+        ],
+        "market_covered": "US Equities/FX",
+        "assets_covered": [
+            "Equities",
+            "Currencies"
+        ],
+        "methodology": "Practical guide to implementing quantitative strategies.",
+        "key_findings": "Provides concrete tests (ADF, Hurst exponent) to determine if a series is mean-reverting or trending.",
+        "backtest_period": "2000s",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Many specific strategies have degraded since publication.",
+        "implementation_notes": "Excellent practical guide for testing structural characteristics of time series.",
+        "beginner_summary": "A practical handbook for building trading algorithms based on math rather than intuition.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "lopezdeprado-2018-advances",
+        "title": "Advances in Financial Machine Learning",
+        "authors": [
+            "Marcos M. L\u00f3pez de Prado"
+        ],
+        "year": 2018,
+        "link": "link_to_verify",
+        "source_type": "Book",
+        "strategy_tags": [
+            "Machine learning forecasting"
+        ],
+        "market_covered": "General",
+        "assets_covered": [
+            "Any"
+        ],
+        "methodology": "Methodological guide to avoiding backtest overfitting with ML.",
+        "key_findings": "Standard ML techniques fail in finance because financial data is non-stationary and standard cross-validation leaks information.",
+        "backtest_period": "Theoretical/Methodological",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Highly technical, steep learning curve.",
+        "implementation_notes": "Use Purged Cross-Validation and fractional differentiation.",
+        "beginner_summary": "Explains why most machine learning fails in finance and provides the specific tools to do it correctly.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "french-1980-weekend",
+        "title": "Stock Returns and the Weekend Effect",
+        "authors": [
+            "Kenneth R. French"
+        ],
+        "year": 1980,
+        "link": "https://doi.org/10.1016/0304-405X(80)90021-5",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Calendar effects"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Analysis of daily stock index returns.",
+        "key_findings": "The expected return on Monday is negative, contradicting the idea that weekend risk requires a premium.",
+        "backtest_period": "1953-1977",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Effect has largely vanished in modern markets.",
+        "implementation_notes": "Historical anomaly; mostly useful for academic study.",
+        "beginner_summary": "Found that stocks historically tended to drop on Mondays.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "hargis-1997-adr",
+        "title": "Do Foreign Investors Destabilize Emerging Markets?",
+        "authors": [
+            "Kent Hargis"
+        ],
+        "year": 1997,
+        "link": "link_to_verify",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Pairs trading"
+        ],
+        "market_covered": "Emerging Markets",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Analyzing ADRs vs local shares.",
+        "key_findings": "Cross-listing improves liquidity but can create arbitrage opportunities.",
+        "backtest_period": "1990-1994",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Arbitrage is often limited by capital controls or currency risk.",
+        "implementation_notes": "Foundation for ADR/Local pairs trading.",
+        "beginner_summary": "Investigates the price differences between a foreign stock and its US-traded counterpart (ADR).",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "malkiel-1995-survivorship",
+        "title": "Returns from Investing in Equity Mutual Funds 1971 to 1991",
+        "authors": [
+            "Burton G. Malkiel"
+        ],
+        "year": 1995,
+        "link": "https://doi.org/10.1111/j.1540-6261.1995.tb04795.x",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Efficient Market Hypothesis"
+        ],
+        "market_covered": "US Mutual Funds",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Accounting for survivorship bias in fund databases.",
+        "key_findings": "When failed funds are included, average mutual fund performance is significantly worse than previously thought.",
+        "backtest_period": "1971-1991",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Focuses purely on mutual funds.",
+        "implementation_notes": "Crucial reminder to use survivorship-bias-free data in backtesting.",
+        "beginner_summary": "Proved that studies showing mutual funds are successful were flawed because they ignored funds that went bankrupt.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "hirshleifer-2001-investor-psychology",
+        "title": "Investor Psychology and Asset Pricing",
+        "authors": [
+            "David Hirshleifer"
+        ],
+        "year": 2001,
+        "link": "https://doi.org/10.1111/0022-1082.00379",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Behavioral Finance"
+        ],
+        "market_covered": "General",
+        "assets_covered": [
+            "Any"
+        ],
+        "methodology": "Comprehensive review of behavioral finance literature.",
+        "key_findings": "Heuristics and biases (overconfidence, representativeness) systematically affect asset prices.",
+        "backtest_period": "Review",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Behavioral explanations can sometimes be fitted to any outcome.",
+        "implementation_notes": "Use to understand the psychological drivers behind momentum and mean reversion.",
+        "beginner_summary": "A master overview of all the psychological mistakes investors make and how they impact prices.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "hastie-2009-esl",
+        "title": "The Elements of Statistical Learning",
+        "authors": [
+            "Trevor Hastie",
+            "Robert Tibshirani",
+            "Jerome Friedman"
+        ],
+        "year": 2009,
+        "link": "https://hastie.su.domains/ElemStatLearn/",
+        "source_type": "Book",
+        "strategy_tags": [
+            "Machine learning forecasting"
+        ],
+        "market_covered": "General",
+        "assets_covered": [
+            "Any"
+        ],
+        "methodology": "Comprehensive textbook on statistical learning algorithms.",
+        "key_findings": "Provides the mathematical foundations for regression, classification, trees, and neural networks.",
+        "backtest_period": "Theoretical",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Not specifically tailored to the noise characteristics of financial data.",
+        "implementation_notes": "The standard reference for understanding the algorithms used in quant ML.",
+        "beginner_summary": "The bible of machine learning, explaining how all the modern algorithms actually work mathematically.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "enders-2014-applied-econometrics",
+        "title": "Applied Econometric Time Series",
+        "authors": [
+            "Walter Enders"
+        ],
+        "year": 2014,
+        "link": "link_to_verify",
+        "source_type": "Book",
+        "strategy_tags": [
+            "ARIMA",
+            "Cointegration"
+        ],
+        "market_covered": "General",
+        "assets_covered": [
+            "Any"
+        ],
+        "methodology": "Textbook on time series econometrics.",
+        "key_findings": "Detailed methods for testing unit roots, cointegration, and building VAR/VECM models.",
+        "backtest_period": "Theoretical",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Focuses on linear models.",
+        "implementation_notes": "Essential for robust statistical arbitrage modeling.",
+        "beginner_summary": "A textbook teaching the statistical techniques needed to prove if two prices are linked or just moving randomly.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "ross-1976-apt",
+        "title": "The Arbitrage Theory of Capital Asset Pricing",
+        "authors": [
+            "Stephen A. Ross"
+        ],
+        "year": 1976,
+        "link": "https://doi.org/10.1016/0022-0531(76)90046-6",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Modern Portfolio Theory",
+            "Factor investing"
+        ],
+        "market_covered": "Theoretical",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Arbitrage pricing theory (APT) as an alternative to CAPM.",
+        "key_findings": "Asset returns can be modeled as a linear function of various macroeconomic factors, not just market beta.",
+        "backtest_period": "Theoretical",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "The theory does not specify what the factors actually are.",
+        "implementation_notes": "The theoretical justification for all multi-factor equity models.",
+        "beginner_summary": "Argues that a stock's return is driven by several different economic forces, not just the overall stock market.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "shiller-1981-volatility",
+        "title": "Do Stock Prices Move Too Much to be Justified by Subsequent Changes in Dividends?",
+        "authors": [
+            "Robert J. Shiller"
+        ],
+        "year": 1981,
+        "link": "https://www.jstor.org/stable/1802670",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Limits to arbitrage",
+            "Behavioral Finance"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Variance bounds tests on stock prices vs dividends.",
+        "key_findings": "Stock prices are far more volatile than the discounted value of their future dividends, violating the EMH.",
+        "backtest_period": "1871-1979",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Assumes a constant discount rate.",
+        "implementation_notes": "Supports the idea that market prices contain a large noise/sentiment component.",
+        "beginner_summary": "Proves that the stock market bounces around way more than the actual businesses do.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "de-bondt-1985-overreaction",
+        "title": "Does the Stock Market Overreact?",
+        "authors": [
+            "Werner F. M. De Bondt",
+            "Richard Thaler"
+        ],
+        "year": 1985,
+        "link": "https://doi.org/10.1111/j.1540-6261.1985.tb05004.x",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Mean reversion",
+            "Behavioral Finance"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Analyzing extreme long-term winners and losers.",
+        "key_findings": "Portfolios of prior 'losers' strongly outperform prior 'winners' over the next 3-5 years.",
+        "backtest_period": "1926-1982",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Effect is concentrated in January and in small-cap stocks.",
+        "implementation_notes": "Basis for long-term contrarian value strategies.",
+        "beginner_summary": "Shows that investors overreact to bad news, pushing prices too low, making 'loser' stocks good long-term investments.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "mandelbrot-1963-cotton",
+        "title": "The Variation of Certain Speculative Prices",
+        "authors": [
+            "Benoit Mandelbrot"
+        ],
+        "year": 1963,
+        "link": "https://doi.org/10.1086/258792",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Random Walk",
+            "Risk management"
+        ],
+        "market_covered": "Commodities",
+        "assets_covered": [
+            "Commodities"
+        ],
+        "methodology": "Analysis of cotton price changes.",
+        "key_findings": "Price changes do not follow a normal distribution; they have 'fat tails' and exhibit volatility clustering.",
+        "backtest_period": "1900-1960",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Models based on infinite variance are hard to work with practically.",
+        "implementation_notes": "A dire warning not to rely on normal distributions for risk management.",
+        "beginner_summary": "Discovered that extreme market crashes happen far more often than standard statistics predict.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "rubinstein-2001-rational-markets",
+        "title": "Rational Markets: Yes or No? The Affirmative Case",
+        "authors": [
+            "Mark Rubinstein"
+        ],
+        "year": 2001,
+        "link": "https://doi.org/10.2469/faj.v57.n3.2447",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Efficient Market Hypothesis"
+        ],
+        "market_covered": "General",
+        "assets_covered": [
+            "Any"
+        ],
+        "methodology": "Review and defense of EMH against behavioral critiques.",
+        "key_findings": "While anomalies exist on paper, trading costs and limits to arbitrage prevent exploiting them profitably.",
+        "backtest_period": "Theoretical",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Perhaps overly dismissive of persistent factor premia.",
+        "implementation_notes": "A reminder to deeply scrutinize transaction costs in any backtest.",
+        "beginner_summary": "A strong defense of the idea that while markets aren't perfectly rational, they are too efficient to easily beat.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "bouchaud-2008-markets-endogenous",
+        "title": "Markets are strictly complex: A physicist's view of finance",
+        "authors": [
+            "Jean-Philippe Bouchaud"
+        ],
+        "year": 2008,
+        "link": "link_to_verify",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Reflexivity",
+            "Order flow imbalance"
+        ],
+        "market_covered": "General",
+        "assets_covered": [
+            "Any"
+        ],
+        "methodology": "Econophysics approach to market dynamics.",
+        "key_findings": "Most price jumps are endogenous (caused by market micro-structure and feedback loops) rather than exogenous news.",
+        "backtest_period": "Theoretical",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Micro-structure effects can be hard to trade at low frequencies.",
+        "implementation_notes": "Focus on order book dynamics rather than news feeds for HFT.",
+        "beginner_summary": "Argues that most market crashes and spikes are caused by internal mechanics of the market itself, not real-world news.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "titman-2004-asset-growth",
+        "title": "Capital Investments and Stock Returns",
+        "authors": [
+            "Sheridan Titman",
+            "K. C. John Wei",
+            "Feixue Xie"
+        ],
+        "year": 2004,
+        "link": "https://doi.org/10.1017/S002210900000289X",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Factor investing",
+            "Accruals anomaly"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Cross-sectional analysis of corporate investment rates.",
+        "key_findings": "Firms that increase capital investments significantly earn lower subsequent stock returns.",
+        "backtest_period": "1973-1996",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Can be confounded by industry-wide growth cycles.",
+        "implementation_notes": "Avoid companies rapidly expanding their asset base via acquisitions or heavy capex.",
+        "beginner_summary": "Companies that heavily expand or buy other companies tend to be bad investments shortly after.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "bali-2011-max-effect",
+        "title": "Maxing Out: Stocks as Lotteries and the Cross-Section of Expected Returns",
+        "authors": [
+            "Turan G. Bali",
+            "Nusret Cakici",
+            "Robert F. Whitelaw"
+        ],
+        "year": 2011,
+        "link": "https://doi.org/10.1016/j.jfineco.2010.08.014",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Behavioral Finance"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Sorting stocks by their maximum daily return in the prior month.",
+        "key_findings": "Stocks with extreme positive daily returns in the past month underperform in the following month (lottery effect).",
+        "backtest_period": "1962-2005",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "These stocks are highly volatile and costly to short.",
+        "implementation_notes": "Avoid buying stocks just because they had one recent massive spike.",
+        "beginner_summary": "Investors overpay for stocks that occasionally have massive 1-day spikes, treating them like lottery tickets.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "sloan-1996-accruals",
+        "title": "Do Stock Prices Fully Reflect Information in Accruals and Cash Flows about Future Earnings?",
+        "authors": [
+            "Richard G. Sloan"
+        ],
+        "year": 1996,
+        "link": "https://www.jstor.org/stable/248290",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Accruals anomaly"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Decomposing earnings into cash flows and accruals.",
+        "key_findings": "Firms with high accruals earn lower future returns, while firms with high cash flows earn higher returns.",
+        "backtest_period": "1962-1991",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Accounting standards have evolved.",
+        "implementation_notes": "Use as a quality factor in a multi-factor equity model.",
+        "beginner_summary": "Companies whose earnings are backed by actual cash perform better than those relying on accounting adjustments.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "piotroski-2000-fscore",
+        "title": "Value Investing: The Use of Historical Financial Statement Information to Separate Winners from Losers",
+        "authors": [
+            "Joseph D. Piotroski"
+        ],
+        "year": 2000,
+        "link": "https://www.jstor.org/stable/2672906",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Piotroski F-score"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "9-point scoring system based on accounting data.",
+        "key_findings": "Applying the F-score to high book-to-market (value) stocks shifts the return distribution significantly to the right.",
+        "backtest_period": "1976-1996",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Best applied to small-cap or distressed value stocks; not as effective on large-caps.",
+        "implementation_notes": "Use as a screen to avoid 'value traps'.",
+        "beginner_summary": "A simple 9-point checklist using basic accounting data that helps identify healthy, cheap companies.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "baker-2006-sentiment",
+        "title": "Investor Sentiment and the Cross-Section of Stock Returns",
+        "authors": [
+            "Malcolm Baker",
+            "Jeffrey Wurgler"
+        ],
+        "year": 2006,
+        "link": "https://doi.org/10.1111/j.1540-6261.2006.00885.x",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Sentiment"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Constructing a top-down investor sentiment index.",
+        "key_findings": "When sentiment is high, speculative/hard-to-value stocks earn lower subsequent returns.",
+        "backtest_period": "1968-2001",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Sentiment is difficult to measure in real-time.",
+        "implementation_notes": "Use as a regime filter for sizing factor exposures.",
+        "beginner_summary": "When investors are overly excited (high sentiment), speculative stocks tend to perform poorly going forward.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "da-2011-google-trends",
+        "title": "In Search of Attention",
+        "authors": [
+            "Zhi Da",
+            "Joseph Engelberg",
+            "Pengjie Gao"
+        ],
+        "year": 2011,
+        "link": "https://doi.org/10.1111/j.1540-6261.2011.01679.x",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Google Trends"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Using Google Search Volume as a measure of retail attention.",
+        "key_findings": "An increase in search volume predicts higher stock prices in the next 2 weeks and an eventual reversal.",
+        "backtest_period": "2004-2008",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Alpha decays rapidly and requires frequent trading.",
+        "implementation_notes": "Useful as a short-term retail flow indicator.",
+        "beginner_summary": "High search volume on Google for a stock indicates retail interest, predicting a short-term price bump.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "asquith-2005-short-interest",
+        "title": "Short Interest, Institutional Ownership, and Stock Returns",
+        "authors": [
+            "Paul Asquith",
+            "Parag A. Pathak",
+            "Jay R. Ritter"
+        ],
+        "year": 2005,
+        "link": "https://doi.org/10.1016/j.jfineco.2004.10.006",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Short interest"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Analyzing highly shorted stocks while controlling for institutional ownership.",
+        "key_findings": "Heavily shorted stocks significantly underperform, especially when institutional ownership is low (meaning they are hard to borrow).",
+        "backtest_period": "1988-2002",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Borrowing costs often consume much of the theoretical short alpha.",
+        "implementation_notes": "Use high short interest as a negative screen for long portfolios.",
+        "beginner_summary": "Stocks that many investors are shorting tend to perform poorly, confirming that short-sellers are often 'smart money'.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "pan-2006-put-call",
+        "title": "The Information in Option Volume for Future Stock Prices",
+        "authors": [
+            "Jun Pan",
+            "Allen M. Poteshman"
+        ],
+        "year": 2006,
+        "link": "https://doi.org/10.1093/rfs/hhj010",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Put-call ratio"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities",
+            "Options"
+        ],
+        "methodology": "Analyzing put/call trading volume by customer type.",
+        "key_findings": "High put-call volume ratios by opening buyers strongly predict lower future stock prices.",
+        "backtest_period": "1990-2001",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Requires proprietary or high-quality option order flow data.",
+        "implementation_notes": "Focus on opening transactions, not just total volume.",
+        "beginner_summary": "When many people buy put options (betting the price will drop), the stock usually does drop.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "thaler-1987-calendar",
+        "title": "Seasonal Movements in Security Prices II: Weekend, Holiday, Turn of the Month, and Intraday Effects",
+        "authors": [
+            "Richard H. Thaler"
+        ],
+        "year": 1987,
+        "link": "https://www.jstor.org/stable/1942892",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Calendar effects"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Review of empirical anomalies related to calendar time.",
+        "key_findings": "Returns tend to be higher at the turn of the month and lower on Mondays.",
+        "backtest_period": "Pre-1987",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Many calendar anomalies have diminished or disappeared post-publication.",
+        "implementation_notes": "Use to tilt execution timing rather than as standalone strategies.",
+        "beginner_summary": "Documents quirky patterns like stocks performing better at the start of a month or worse on Mondays.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "lucca-2015-fomc",
+        "title": "The Pre-FOMC Announcement Drift",
+        "authors": [
+            "David O. Lucca",
+            "Emanuel Moench"
+        ],
+        "year": 2015,
+        "link": "https://doi.org/10.1111/jofi.12228",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "FOMC drift"
+        ],
+        "market_covered": "US Equities",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Analyzing high-frequency returns around Federal Reserve meetings.",
+        "key_findings": "US equities experience massive excess returns in the 24 hours prior to scheduled FOMC announcements.",
+        "backtest_period": "1994-2011",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Cause is highly debated; potential for the anomaly to disappear.",
+        "implementation_notes": "Hold long exposure specifically in the day preceding the announcement.",
+        "beginner_summary": "The stock market tends to rise significantly in the 24 hours right before a Federal Reserve interest rate announcement.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "cont-2014-order-flow",
+        "title": "Price Dynamics in a Markovian Limit Order Market",
+        "authors": [
+            "Rama Cont",
+            "Adrien de Larrard"
+        ],
+        "year": 2014,
+        "link": "https://doi.org/10.1137/110856605",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "Order flow imbalance"
+        ],
+        "market_covered": "US Equities (High Frequency)",
+        "assets_covered": [
+            "Equities"
+        ],
+        "methodology": "Stochastic modeling of the limit order book.",
+        "key_findings": "The imbalance between the number of shares at the best bid and ask determines the direction of the next price move.",
+        "backtest_period": "2010",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Predictive power is very short-lived (microseconds/milliseconds).",
+        "implementation_notes": "Requires low-latency infrastructure and L2 data.",
+        "beginner_summary": "If there are more buy orders than sell orders sitting in the order book, the price is about to go up.",
+        "related_strategy_ids": []
+    },
+    {
+        "id": "easley-2012-vpin",
+        "title": "Flow Toxicity and Liquidity in a High-Frequency World",
+        "authors": [
+            "David Easley",
+            "Marcos M. L\u00f3pez de Prado",
+            "Maureen O'Hara"
+        ],
+        "year": 2012,
+        "link": "https://doi.org/10.1093/rfs/hhs053",
+        "source_type": "Journal Article",
+        "strategy_tags": [
+            "VPIN"
+        ],
+        "market_covered": "US Futures/Equities",
+        "assets_covered": [
+            "Equities",
+            "Futures"
+        ],
+        "methodology": "Volume-synchronized probability of informed trading.",
+        "key_findings": "VPIN metric can forecast short-term volatility and liquidity crashes (like the Flash Crash).",
+        "backtest_period": "2010",
+        "reported_metrics": "Not reported in available summary.",
+        "limitations": "Debated accuracy among academics; computationally intensive.",
+        "implementation_notes": "Use as a risk-management tool to reduce position sizes when toxicity is high.",
+        "beginner_summary": "A metric that detects when 'toxic' (highly informed) order flow enters the market, predicting sudden volatility.",
+        "related_strategy_ids": []
+    }
+]
