@@ -1,0 +1,7 @@
+{
+    "id": "short_term_reversal",
+    "name": "Short-Term Reversal",
+    "type": "mean_reversion",
+    "description": "Short-Term Reversal Strategy",
+    "caveats": "None"
+}

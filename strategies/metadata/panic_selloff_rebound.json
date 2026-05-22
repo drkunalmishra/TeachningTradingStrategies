@@ -1,0 +1,7 @@
+{
+    "id": "panic_selloff_rebound",
+    "name": "Panic Selloff Rebound",
+    "type": "mean_reversion",
+    "description": "Panic Selloff Rebound Strategy",
+    "caveats": "None"
+}

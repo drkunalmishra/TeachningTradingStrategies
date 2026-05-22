@@ -1,0 +1,7 @@
+{
+    "id": "regression_to_mean",
+    "name": "Regression to Mean / Galton",
+    "type": "mean_reversion",
+    "description": "Regression to Mean / Galton Strategy",
+    "caveats": "None"
+}

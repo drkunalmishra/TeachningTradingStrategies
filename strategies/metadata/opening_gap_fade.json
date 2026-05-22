@@ -1,0 +1,7 @@
+{
+    "id": "opening_gap_fade",
+    "name": "Opening Gap Fade",
+    "type": "mean_reversion",
+    "description": "Opening Gap Fade Strategy",
+    "caveats": "Daily approximation used. Strategy relies on intraday dynamics."
+}
