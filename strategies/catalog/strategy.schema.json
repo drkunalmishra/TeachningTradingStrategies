@@ -1,0 +1,308 @@
+{
+  "$defs": {
+    "ImplementationStatus": {
+      "enum": [
+        "Proposed",
+        "In Development",
+        "Implemented",
+        "Tested",
+        "Deprecated"
+      ],
+      "title": "ImplementationStatus",
+      "type": "string"
+    },
+    "StrategyType": {
+      "enum": [
+        "Momentum",
+        "Mean Reversion",
+        "Arbitrage",
+        "Market Making",
+        "Statistical",
+        "Other"
+      ],
+      "title": "StrategyType",
+      "type": "string"
+    }
+  },
+  "properties": {
+    "id": {
+      "description": "Unique identifier for the strategy",
+      "title": "Id",
+      "type": "string"
+    },
+    "name": {
+      "description": "Name of the strategy",
+      "title": "Name",
+      "type": "string"
+    },
+    "strategy_type": {
+      "$ref": "#/$defs/StrategyType"
+    },
+    "category": {
+      "title": "Category",
+      "type": "string"
+    },
+    "sub_category": {
+      "title": "Sub Category",
+      "type": "string"
+    },
+    "is_directly_backtestable": {
+      "title": "Is Directly Backtestable",
+      "type": "boolean"
+    },
+    "backtestability_reason": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Backtestability Reason"
+    },
+    "used_for": {
+      "title": "Used For",
+      "type": "string"
+    },
+    "works_best_in": {
+      "title": "Works Best In",
+      "type": "string"
+    },
+    "main_risk": {
+      "title": "Main Risk",
+      "type": "string"
+    },
+    "backtesting_results_from_papers": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Backtesting Results From Papers"
+    },
+    "accuracy_on_nifty": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Accuracy On Nifty"
+    },
+    "accuracy_on_sp": {
+      "anyOf": [
+        {
+          "type": "number"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "title": "Accuracy On Sp"
+    },
+    "signal_to_long": {
+      "title": "Signal To Long",
+      "type": "string"
+    },
+    "signal_to_short": {
+      "title": "Signal To Short",
+      "type": "string"
+    },
+    "exit_rule": {
+      "title": "Exit Rule",
+      "type": "string"
+    },
+    "stop_loss_rule": {
+      "title": "Stop Loss Rule",
+      "type": "string"
+    },
+    "take_profit_rule": {
+      "title": "Take Profit Rule",
+      "type": "string"
+    },
+    "horizon": {
+      "title": "Horizon",
+      "type": "string"
+    },
+    "data_required": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Data Required",
+      "type": "array"
+    },
+    "alternative_data_required": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Alternative Data Required",
+      "type": "array"
+    },
+    "backtest_priority": {
+      "title": "Backtest Priority",
+      "type": "string"
+    },
+    "implementation_complexity": {
+      "title": "Implementation Complexity",
+      "type": "string"
+    },
+    "research_paper_links": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Research Paper Links",
+      "type": "array"
+    },
+    "research_summary": {
+      "title": "Research Summary",
+      "type": "string"
+    },
+    "assumptions": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Assumptions",
+      "type": "array"
+    },
+    "backtest_caveats": {
+      "title": "Backtest Caveats",
+      "type": "string"
+    },
+    "market_fit": {
+      "title": "Market Fit",
+      "type": "string"
+    },
+    "required_indicators": {
+      "items": {
+        "type": "string"
+      },
+      "title": "Required Indicators",
+      "type": "array"
+    },
+    "parameter_defaults": {
+      "additionalProperties": true,
+      "title": "Parameter Defaults",
+      "type": "object"
+    },
+    "parameter_ranges": {
+      "additionalProperties": true,
+      "title": "Parameter Ranges",
+      "type": "object"
+    },
+    "risk_level": {
+      "title": "Risk Level",
+      "type": "string"
+    },
+    "student_explanation": {
+      "title": "Student Explanation",
+      "type": "string"
+    },
+    "formula": {
+      "title": "Formula",
+      "type": "string"
+    },
+    "pseudo_code": {
+      "title": "Pseudo Code",
+      "type": "string"
+    },
+    "implementation_status": {
+      "$ref": "#/$defs/ImplementationStatus"
+    },
+    "suitable_for_nifty50": {
+      "title": "Suitable For Nifty50",
+      "type": "boolean"
+    },
+    "suitable_for_banknifty": {
+      "title": "Suitable For Banknifty",
+      "type": "boolean"
+    },
+    "suitable_for_sector_indices": {
+      "title": "Suitable For Sector Indices",
+      "type": "boolean"
+    },
+    "suitable_for_sp500": {
+      "title": "Suitable For Sp500",
+      "type": "boolean"
+    },
+    "expected_data_frequency": {
+      "title": "Expected Data Frequency",
+      "type": "string"
+    },
+    "transaction_cost_sensitivity": {
+      "title": "Transaction Cost Sensitivity",
+      "type": "string"
+    },
+    "slippage_sensitivity": {
+      "title": "Slippage Sensitivity",
+      "type": "string"
+    },
+    "overfitting_risk": {
+      "title": "Overfitting Risk",
+      "type": "string"
+    },
+    "survivorship_bias_risk": {
+      "title": "Survivorship Bias Risk",
+      "type": "string"
+    },
+    "lookahead_bias_risk": {
+      "title": "Lookahead Bias Risk",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "strategy_type",
+    "category",
+    "sub_category",
+    "is_directly_backtestable",
+    "used_for",
+    "works_best_in",
+    "main_risk",
+    "signal_to_long",
+    "signal_to_short",
+    "exit_rule",
+    "stop_loss_rule",
+    "take_profit_rule",
+    "horizon",
+    "data_required",
+    "alternative_data_required",
+    "backtest_priority",
+    "implementation_complexity",
+    "research_paper_links",
+    "research_summary",
+    "assumptions",
+    "backtest_caveats",
+    "market_fit",
+    "required_indicators",
+    "parameter_defaults",
+    "parameter_ranges",
+    "risk_level",
+    "student_explanation",
+    "formula",
+    "pseudo_code",
+    "implementation_status",
+    "suitable_for_nifty50",
+    "suitable_for_banknifty",
+    "suitable_for_sector_indices",
+    "suitable_for_sp500",
+    "expected_data_frequency",
+    "transaction_cost_sensitivity",
+    "slippage_sensitivity",
+    "overfitting_risk",
+    "survivorship_bias_risk",
+    "lookahead_bias_risk"
+  ],
+  "title": "Strategy",
+  "type": "object"
+}

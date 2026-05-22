@@ -1,0 +1,62 @@
+{
+  "properties": {
+    "id": {
+      "description": "Unique identifier for the backtest config",
+      "title": "Id",
+      "type": "string"
+    },
+    "strategy_id": {
+      "description": "ID of the strategy to backtest",
+      "title": "Strategy Id",
+      "type": "string"
+    },
+    "market_id": {
+      "description": "ID of the market to backtest on",
+      "title": "Market Id",
+      "type": "string"
+    },
+    "start_date": {
+      "description": "Start date of the backtest (YYYY-MM-DD)",
+      "title": "Start Date",
+      "type": "string"
+    },
+    "end_date": {
+      "description": "End date of the backtest (YYYY-MM-DD)",
+      "title": "End Date",
+      "type": "string"
+    },
+    "initial_capital": {
+      "description": "Initial capital for the backtest",
+      "title": "Initial Capital",
+      "type": "number"
+    },
+    "parameters": {
+      "additionalProperties": true,
+      "description": "Strategy parameters for this backtest",
+      "title": "Parameters",
+      "type": "object"
+    },
+    "transaction_costs": {
+      "default": 0.0,
+      "description": "Transaction costs per trade",
+      "title": "Transaction Costs",
+      "type": "number"
+    },
+    "slippage": {
+      "default": 0.0,
+      "description": "Slippage assumption",
+      "title": "Slippage",
+      "type": "number"
+    }
+  },
+  "required": [
+    "id",
+    "strategy_id",
+    "market_id",
+    "start_date",
+    "end_date",
+    "initial_capital"
+  ],
+  "title": "BacktestConfig",
+  "type": "object"
+}
