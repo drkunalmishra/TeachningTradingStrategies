@@ -1,0 +1,112 @@
+[
+    {
+        "question": "What does a high Sharpe ratio indicate?",
+        "options": [
+            "The strategy takes on too much risk.",
+            "The strategy generates good returns compared to the risk it takes.",
+            "The strategy is guaranteed to never lose money.",
+            "The strategy only trades volatile stocks."
+        ],
+        "correct_answer": "The strategy generates good returns compared to the risk it takes.",
+        "explanation": "The Sharpe ratio measures risk-adjusted return. A higher number means you are getting more return for every unit of risk you take."
+    },
+    {
+        "question": "If you buy a stock hoping its price goes up, what kind of position do you have?",
+        "options": [
+            "Short Position",
+            "Neutral Position",
+            "Long Position",
+            "Hedged Position"
+        ],
+        "correct_answer": "Long Position",
+        "explanation": "A long position means you own the asset and profit if its price increases."
+    },
+    {
+        "question": "What is the main danger of a Mean Reversion strategy?",
+        "options": [
+            "Prices never bounce back.",
+            "It requires you to hold a stock for 10 years.",
+            "A strong trend might continue, meaning the price doesn't revert to the average soon enough.",
+            "It only works on cryptocurrencies."
+        ],
+        "correct_answer": "A strong trend might continue, meaning the price doesn't revert to the average soon enough.",
+        "explanation": "Mean reversion assumes prices will return to normal. If the market is in a massive, continuous trend, you might lose a lot of money waiting for the bounce."
+    },
+    {
+        "question": "What does 'Slippage' refer to in trading?",
+        "options": [
+            "Dropping your phone while making a trade.",
+            "The difference between the expected price of a trade and the actual price it executes at.",
+            "A gradual decline in a company's profits over several years.",
+            "When a broker charges you an unexpected fee."
+        ],
+        "correct_answer": "The difference between the expected price of a trade and the actual price it executes at.",
+        "explanation": "Slippage happens in fast-moving markets when the price changes between the moment you hit 'buy' and the moment the order actually goes through."
+    },
+    {
+        "question": "If you are using a 'Trend Following' strategy, when do you usually buy?",
+        "options": [
+            "When the price hits rock bottom.",
+            "When the price has already started moving up and shows strong momentum.",
+            "Right before a major news announcement.",
+            "When the price is completely flat and boring."
+        ],
+        "correct_answer": "When the price has already started moving up and shows strong momentum.",
+        "explanation": "Trend followers don't try to guess the bottom. They wait for a clear upward trend to establish itself before jumping on board."
+    },
+    {
+        "question": "What is a 'Drawdown'?",
+        "options": [
+            "A fee paid to withdraw your money from a broker.",
+            "The percentage drop from your portfolio's highest value to its lowest point.",
+            "Drawing a trendline on a price chart.",
+            "A type of bank account."
+        ],
+        "correct_answer": "The percentage drop from your portfolio's highest value to its lowest point.",
+        "explanation": "Drawdown measures the pain of holding an investment. If your account goes from $10,000 down to $8,000, you suffered a 20% drawdown."
+    },
+    {
+        "question": "Why is 'Look-ahead bias' bad in backtesting?",
+        "options": [
+            "Because looking at screens too long hurts your eyes.",
+            "It tricks you into thinking a strategy is great by using future information that wouldn't have been available at the time.",
+            "It forces you to only trade technology stocks.",
+            "It means you are only looking at winning trades and ignoring losers."
+        ],
+        "correct_answer": "It tricks you into thinking a strategy is great by using future information that wouldn't have been available at the time.",
+        "explanation": "If your test 'knows' a company's earnings report before it was actually published, the test is cheating and the results are useless."
+    },
+    {
+        "question": "What is the purpose of a Stop-Loss order?",
+        "options": [
+            "To automatically sell an asset if it drops to a certain price, limiting your losses.",
+            "To stop trading for the day so you don't overtrade.",
+            "To guarantee you make a profit on every trade.",
+            "To prevent the stock market from crashing."
+        ],
+        "correct_answer": "To automatically sell an asset if it drops to a certain price, limiting your losses.",
+        "explanation": "A stop-loss acts like a safety net. If you are wrong about a trade, it gets you out before a small loss turns into a disaster."
+    },
+    {
+        "question": "What does a high Volume breakout indicate?",
+        "options": [
+            "The market is very quiet and boring.",
+            "Only a few people are trading, so the price might drop soon.",
+            "A lot of traders are participating in the move, making the breakout more trustworthy.",
+            "The stock exchange is about to close."
+        ],
+        "correct_answer": "A lot of traders are participating in the move, making the breakout more trustworthy.",
+        "explanation": "Volume confirms a price move. If a price breaks a resistance level with huge volume, it means serious money is behind the move."
+    },
+    {
+        "question": "What is 'Diversification'?",
+        "options": [
+            "Putting all your money into the one best stock.",
+            "Spreading your investments across different assets to reduce overall risk.",
+            "Trading multiple times a minute.",
+            "Using a complex mathematical formula to predict prices."
+        ],
+        "correct_answer": "Spreading your investments across different assets to reduce overall risk.",
+        "explanation": "Diversification is the 'don't put all your eggs in one basket' rule. If one investment fails, the others might still succeed, protecting your total wealth."
+    }
+]
