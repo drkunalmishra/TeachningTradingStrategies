@@ -1,0 +1,7 @@
+{
+    "id": "vwap_reversion",
+    "name": "VWAP Reversion",
+    "type": "mean_reversion",
+    "description": "VWAP Reversion Strategy",
+    "caveats": "Daily approximation used. Strategy relies on intraday dynamics."
+}

@@ -1,0 +1,7 @@
+{
+    "id": "high_52_week_momentum",
+    "name": "52-Week High Momentum",
+    "type": "momentum",
+    "description": "52-Week High Momentum Strategy",
+    "caveats": "None"
+}

@@ -1,0 +1,7 @@
+{
+    "id": "long_term_reversal",
+    "name": "Long-Term Reversal",
+    "type": "mean_reversion",
+    "description": "Long-Term Reversal Strategy",
+    "caveats": "None"
+}

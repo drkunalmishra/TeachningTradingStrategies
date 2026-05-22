@@ -1,0 +1,7 @@
+{
+    "id": "volume_momentum",
+    "name": "Volume Momentum",
+    "type": "momentum",
+    "description": "Volume Momentum Strategy",
+    "caveats": "None"
+}
