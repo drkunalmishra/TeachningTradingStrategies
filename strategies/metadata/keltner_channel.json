@@ -1,0 +1,18 @@
+{
+    "id": "keltner_channel",
+    "name": "Keltner Channel Breakout",
+    "category": "Volatility Breakout",
+    "description": "A breakout strategy that uses channels based on the Average True Range (ATR) around an Exponential Moving Average (EMA).",
+    "beginner_explanation": "Similar to Bollinger Bands, but uses average daily price swings (ATR) to draw the channels instead of standard deviation. When the price bursts through the top channel, we assume a strong uptrend is starting and buy. If it drops through the bottom, we sell.",
+    "caveats": "Like all breakout strategies, it is susceptible to false breakouts where the price breaks the channel but immediately reverses.",
+    "default_parameters": {
+        "period": 20,
+        "atr_period": 10,
+        "multiplier": 2.0
+    },
+    "data_requirements": [
+        "high",
+        "low",
+        "close"
+    ]
+}

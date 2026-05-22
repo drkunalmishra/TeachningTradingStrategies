@@ -1,0 +1,15 @@
+{
+    "id": "ema_crossover",
+    "name": "Exponential Moving Average Crossover",
+    "category": "Trend Following",
+    "description": "A trend-following strategy using Exponential Moving Averages (EMA), which give more weight to recent prices.",
+    "beginner_explanation": "Similar to the Simple Moving Average strategy, but the averages react faster to recent price changes. We buy when the faster-reacting average crosses above the slower-reacting one, and sell when it crosses below.",
+    "caveats": "While it reacts faster to price changes than the SMA crossover, this can also lead to more false signals in choppy markets.",
+    "default_parameters": {
+        "fast_period": 12,
+        "slow_period": 26
+    },
+    "data_requirements": [
+        "close"
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "id": "bollinger_squeeze",
+    "name": "Bollinger Band Squeeze",
+    "category": "Volatility Breakout",
+    "description": "A volatility breakout strategy that waits for periods of low volatility (squeeze) followed by a price breakout from the bands.",
+    "beginner_explanation": "When the market gets very quiet, the Bollinger Bands squeeze tightly together. Usually, a quiet market is followed by an explosive move. If the price breaks out of the top band after a squeeze, we buy. If it breaks out of the bottom band, we sell.",
+    "caveats": "False breakouts are common. The price might briefly break one way before strongly reversing in the opposite direction (a 'head fake').",
+    "default_parameters": {
+        "period": 20,
+        "std_dev": 2.0,
+        "squeeze_threshold": 0.05
+    },
+    "data_requirements": [
+        "close"
+    ]
+}

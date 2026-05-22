@@ -1,0 +1,16 @@
+{
+    "id": "donchian_breakout",
+    "name": "Donchian Channel Breakout",
+    "category": "Trend Following",
+    "description": "A breakout strategy that buys when the price exceeds the highest high of the last N periods and sells when it drops below the lowest low of the last N periods.",
+    "beginner_explanation": "This strategy looks for new highs or new lows. If the price goes higher than it has been in the last 20 days, we assume a new uptrend is starting and we buy. If it goes lower than it has been in 20 days, we sell.",
+    "caveats": "Trend following strategies like this one have a low win rate, often around 30-40%. They rely on a few massive winning trades to pay for many small losing trades caused by false breakouts.",
+    "default_parameters": {
+        "period": 20
+    },
+    "data_requirements": [
+        "high",
+        "low",
+        "close"
+    ]
+}

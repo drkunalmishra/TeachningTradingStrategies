@@ -1,0 +1,15 @@
+{
+    "id": "bollinger_reversion",
+    "name": "Bollinger Band Mean Reversion",
+    "category": "Mean Reversion",
+    "description": "A mean-reversion strategy that fades extremes by buying when price falls below the lower Bollinger Band and selling when it rises above the upper Bollinger Band.",
+    "beginner_explanation": "Bollinger Bands create a 'channel' around the price based on recent volatility. Most of the time, the price stays inside the channel. If it breaks out of the bottom, we guess it's stretched too far and will bounce back up, so we buy. If it breaks out of the top, we sell.",
+    "caveats": "In strong trends, the price can 'ride the band', meaning it stays outside the band for a long time, leading to early losses if trying to fade the move.",
+    "default_parameters": {
+        "period": 20,
+        "std_dev": 2.0
+    },
+    "data_requirements": [
+        "close"
+    ]
+}
