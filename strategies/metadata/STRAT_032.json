@@ -1,0 +1,23 @@
+{
+    "id": "STRAT_032",
+    "name": "ATR Breakout",
+    "category": "Technical trading strategy",
+    "sub_category": "Technical trading strategy Models",
+    "strategy_type": "Directional",
+    "is_directly_backtestable": true,
+    "backtestability_reason": "Standard rules apply",
+    "data_required": "Daily OHLCV",
+    "expected_data_frequency": "Daily",
+    "market_fit": "Equities",
+    "implementation_status": "Planned",
+    "implementation_complexity": "Medium",
+    "backtest_priority": "Medium",
+    "suitable_for_nifty50": true,
+    "suitable_for_banknifty": true,
+    "suitable_for_sector_indices": true,
+    "suitable_for_sp500": true,
+    "student_explanation": "The ATR Breakout represents a foundational concept in financial markets. This strategy seeks to explore its validity. It is commonly studied by beginners to understand market dynamics and basic modeling.",
+    "signal_to_long": "Go long when the rules of ATR Breakout generate a positive expected return signal.",
+    "signal_to_short": "Go short when the rules of ATR Breakout generate a negative expected return signal.",
+    "backtest_caveats": "Not directly reported. Requires local backtest."
+}
