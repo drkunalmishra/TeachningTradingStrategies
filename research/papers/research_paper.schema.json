@@ -1,0 +1,71 @@
+{
+  "properties": {
+    "id": {
+      "description": "Unique identifier for the research paper",
+      "title": "Id",
+      "type": "string"
+    },
+    "title": {
+      "description": "Title of the research paper",
+      "title": "Title",
+      "type": "string"
+    },
+    "authors": {
+      "description": "List of authors",
+      "items": {
+        "type": "string"
+      },
+      "title": "Authors",
+      "type": "array"
+    },
+    "publication_year": {
+      "description": "Year of publication",
+      "title": "Publication Year",
+      "type": "integer"
+    },
+    "url": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "default": null,
+      "description": "URL to the paper if available",
+      "title": "Url"
+    },
+    "abstract": {
+      "description": "Abstract of the paper",
+      "title": "Abstract",
+      "type": "string"
+    },
+    "key_findings": {
+      "description": "Key findings or takeaways",
+      "items": {
+        "type": "string"
+      },
+      "title": "Key Findings",
+      "type": "array"
+    },
+    "related_strategies": {
+      "description": "IDs of strategies related to this paper",
+      "items": {
+        "type": "string"
+      },
+      "title": "Related Strategies",
+      "type": "array"
+    }
+  },
+  "required": [
+    "id",
+    "title",
+    "authors",
+    "publication_year",
+    "abstract",
+    "key_findings"
+  ],
+  "title": "ResearchPaper",
+  "type": "object"
+}
