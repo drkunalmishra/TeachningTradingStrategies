@@ -1,0 +1,14 @@
+{
+    "id": "ma_trend_filter",
+    "name": "Moving Average Trend Filter",
+    "category": "Trend Following",
+    "description": "A strategy that uses a single moving average to define the trend, buying when price is above and selling when below.",
+    "beginner_explanation": "This strategy looks at the average price over a certain period. If the current price is higher than this average, the trend is considered up, and we buy. If the price is lower, the trend is down, and we sell.",
+    "caveats": "Like other trend-following strategies, it can get chopped up when the price crosses back and forth over the moving average during a sideways market.",
+    "default_parameters": {
+        "ma_period": 50
+    },
+    "data_requirements": [
+        "close"
+    ]
+}

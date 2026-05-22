@@ -1,0 +1,15 @@
+{
+    "id": "sma_crossover",
+    "name": "Simple Moving Average Crossover",
+    "category": "Trend Following",
+    "description": "A classic trend-following strategy that uses two Simple Moving Averages (SMA).",
+    "beginner_explanation": "This strategy looks at two averages of the price over time: a 'fast' one (fewer days) and a 'slow' one (more days). When the fast average crosses above the slow average, it suggests the price is starting to trend up, so we buy. When the fast average crosses below the slow average, the trend might be turning down, so we sell.",
+    "caveats": "This strategy performs poorly in choppy, sideways markets, generating many false signals ('whipsaws'). It also lags the current price, so entries and exits might happen late in the move.",
+    "default_parameters": {
+        "fast_period": 10,
+        "slow_period": 30
+    },
+    "data_requirements": [
+        "close"
+    ]
+}

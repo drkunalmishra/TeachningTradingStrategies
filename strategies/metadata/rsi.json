@@ -1,0 +1,16 @@
+{
+    "id": "rsi",
+    "name": "Relative Strength Index (RSI) Oversold / Overbought",
+    "category": "Mean Reversion",
+    "description": "A mean-reversion strategy that buys when the asset is 'oversold' and sells when it is 'overbought' based on RSI.",
+    "beginner_explanation": "RSI measures how fast the price is moving. It's a number between 0 and 100. If it goes below 30, it might mean the asset was sold too fast and is due to bounce back up, so we buy. If it goes above 70, it might have gone up too fast and is due to fall, so we sell.",
+    "caveats": "In a strong trend, the RSI can stay overbought or oversold for a long time, leading to early entries against the trend.",
+    "default_parameters": {
+        "rsi_period": 14,
+        "oversold": 30,
+        "overbought": 70
+    },
+    "data_requirements": [
+        "close"
+    ]
+}

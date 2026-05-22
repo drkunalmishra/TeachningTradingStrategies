@@ -1,0 +1,19 @@
+{
+    "id": "stochastic",
+    "name": "Stochastic Oscillator",
+    "category": "Mean Reversion",
+    "description": "A momentum indicator that compares a particular closing price of a security to a range of its prices over a certain period of time.",
+    "beginner_explanation": "This indicator compares where the price is today relative to its recent high and low range. If the price is near the bottom of its recent range (oversold) and starts moving up, we buy. If it's near the top (overbought) and starts moving down, we sell.",
+    "caveats": "Like RSI, it can remain overbought or oversold during strong, sustained trends, causing premature signals.",
+    "default_parameters": {
+        "k_period": 14,
+        "d_period": 3,
+        "oversold": 20,
+        "overbought": 80
+    },
+    "data_requirements": [
+        "high",
+        "low",
+        "close"
+    ]
+}
