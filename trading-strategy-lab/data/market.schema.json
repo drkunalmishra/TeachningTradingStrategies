@@ -1,0 +1,56 @@
+{
+  "properties": {
+    "id": {
+      "description": "Unique identifier for the market",
+      "title": "Id",
+      "type": "string"
+    },
+    "name": {
+      "description": "Name of the market (e.g., Nifty 50)",
+      "title": "Name",
+      "type": "string"
+    },
+    "symbol": {
+      "description": "Trading symbol",
+      "title": "Symbol",
+      "type": "string"
+    },
+    "exchange": {
+      "description": "Exchange (e.g., NSE, NYSE)",
+      "title": "Exchange",
+      "type": "string"
+    },
+    "country": {
+      "description": "Country of the exchange",
+      "title": "Country",
+      "type": "string"
+    },
+    "currency": {
+      "description": "Trading currency",
+      "title": "Currency",
+      "type": "string"
+    },
+    "market_type": {
+      "description": "Type of market (e.g., Equity, Forex, Crypto)",
+      "title": "Market Type",
+      "type": "string"
+    },
+    "trading_hours": {
+      "description": "Trading hours description",
+      "title": "Trading Hours",
+      "type": "string"
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "symbol",
+    "exchange",
+    "country",
+    "currency",
+    "market_type",
+    "trading_hours"
+  ],
+  "title": "Market",
+  "type": "object"
+}
